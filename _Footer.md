@@ -1,0 +1,1 @@
+> In a beginner's mind there are many possibilities. In an expert's mind, there are few.
