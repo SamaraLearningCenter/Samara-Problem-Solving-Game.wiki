@@ -1,1 +1,1 @@
-> In a beginner's mind there are many possibilities. In an expert's mind, there are few.
+> "Dirt blocks are good for the upper-body strength" - Purple Shep, 2018
